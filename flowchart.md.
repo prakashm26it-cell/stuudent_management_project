@@ -1,0 +1,10 @@
+'''mermaid
+flowchart TD
+ A([Start]) --> B[Display Menu]
+ B --> C{Choose Option}
+ C -->|1| D[Add Student]
+ C -->|2| E[View Student]
+ C -->|3| F[Exit]
+ D --> B
+ E --> B
+ F --> G([End])
